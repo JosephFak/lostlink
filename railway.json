@@ -1,0 +1,1 @@
+{"build":{"builder":"DOCKERFILE","dockerfilePath":"Dockerfile"},"deploy":{"healthcheckPath":"/signin.html","healthcheckTimeout":60,"restartPolicyType":"ON_FAILURE"}}

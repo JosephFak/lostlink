@@ -1,0 +1,204 @@
+{
+  "size": 28,
+  "baselineCorrect": 13,
+  "retrievalCorrect": 28,
+  "grounded": true,
+  "rows": [
+    {
+      "query": "carryall with a sun patch",
+      "expected": "LL-1042",
+      "baseline": "none",
+      "actual": "LL-1042",
+      "grounded": true
+    },
+    {
+      "query": "navy bag with pale handles",
+      "expected": "LL-1042",
+      "baseline": "LL-1042",
+      "actual": "LL-1042",
+      "grounded": true
+    },
+    {
+      "query": "shopper with a bicycle",
+      "expected": "LL-1036",
+      "baseline": "none",
+      "actual": "LL-1036",
+      "grounded": true
+    },
+    {
+      "query": "black tote by the coffee shop",
+      "expected": "LL-1036",
+      "baseline": "LL-1036",
+      "actual": "LL-1036",
+      "grounded": true
+    },
+    {
+      "query": "olive headset",
+      "expected": "LL-1041",
+      "baseline": "LL-1041",
+      "actual": "LL-1041",
+      "grounded": true
+    },
+    {
+      "query": "folding earphones in the listening room",
+      "expected": "LL-1041",
+      "baseline": "none",
+      "actual": "LL-1041",
+      "grounded": true
+    },
+    {
+      "query": "orange thermos from the fitness center",
+      "expected": "LL-1040",
+      "baseline": "none",
+      "actual": "LL-1040",
+      "grounded": true
+    },
+    {
+      "query": "amber bottle with black cap",
+      "expected": "LL-1040",
+      "baseline": "LL-1040",
+      "actual": "LL-1040",
+      "grounded": true
+    },
+    {
+      "query": "green diary with elastic",
+      "expected": "LL-1039",
+      "baseline": "LL-1039",
+      "actual": "LL-1039",
+      "grounded": true
+    },
+    {
+      "query": "hardcover journal with cream pages",
+      "expected": "LL-1039",
+      "baseline": "none",
+      "actual": "LL-1039",
+      "grounded": true
+    },
+    {
+      "query": "wine brolly",
+      "expected": "LL-1038",
+      "baseline": "none",
+      "actual": "LL-1038",
+      "grounded": true
+    },
+    {
+      "query": "parasol with a wooden handle",
+      "expected": "LL-1038",
+      "baseline": "none",
+      "actual": "LL-1038",
+      "grounded": true
+    },
+    {
+      "query": "beige billfold from the cafe",
+      "expected": "LL-1037",
+      "baseline": "none",
+      "actual": "LL-1037",
+      "grounded": true
+    },
+    {
+      "query": "leather wallet with stitching",
+      "expected": "LL-1037",
+      "baseline": "LL-1037",
+      "actual": "LL-1037",
+      "grounded": true
+    },
+    {
+      "query": "silver thermos with blue lid",
+      "expected": "LL-1035",
+      "baseline": "LL-1035",
+      "actual": "LL-1035",
+      "grounded": true
+    },
+    {
+      "query": "metallic flask with narrow base",
+      "expected": "LL-1035",
+      "baseline": "LL-1035",
+      "actual": "LL-1035",
+      "grounded": true
+    },
+    {
+      "query": "blue notepad with grid paper",
+      "expected": "LL-1034",
+      "baseline": "LL-1034",
+      "actual": "LL-1034",
+      "grounded": true
+    },
+    {
+      "query": "spiral journal at the gym",
+      "expected": "LL-1034",
+      "baseline": "none",
+      "actual": "LL-1034",
+      "grounded": true
+    },
+    {
+      "query": "a tote",
+      "expected": "clarify",
+      "baseline": "LL-1042",
+      "actual": "clarify",
+      "grounded": true
+    },
+    {
+      "query": "lost my bottle",
+      "expected": "clarify",
+      "baseline": "LL-1040",
+      "actual": "clarify",
+      "grounded": true
+    },
+    {
+      "query": "a notebook",
+      "expected": "clarify",
+      "baseline": "LL-1039",
+      "actual": "clarify",
+      "grounded": true
+    },
+    {
+      "query": "near the library",
+      "expected": "clarify",
+      "baseline": "none",
+      "actual": "clarify",
+      "grounded": true
+    },
+    {
+      "query": "purple violin",
+      "expected": "none",
+      "baseline": "none",
+      "actual": "none",
+      "grounded": true
+    },
+    {
+      "query": "yellow backpack",
+      "expected": "none",
+      "baseline": "none",
+      "actual": "none",
+      "grounded": true
+    },
+    {
+      "query": "a pink umbrella",
+      "expected": "none",
+      "baseline": "LL-1038",
+      "actual": "none",
+      "grounded": true
+    },
+    {
+      "query": "red headphones",
+      "expected": "none",
+      "baseline": "LL-1041",
+      "actual": "none",
+      "grounded": true
+    },
+    {
+      "query": "passport",
+      "expected": "none",
+      "baseline": "none",
+      "actual": "none",
+      "grounded": true
+    },
+    {
+      "query": "marble chessboard",
+      "expected": "none",
+      "baseline": "none",
+      "actual": "none",
+      "grounded": true
+    }
+  ]
+}

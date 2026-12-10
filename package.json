@@ -1,0 +1,31 @@
+{
+  "name": "lostlink",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/local.js",
+    "start": "node scripts/local.js",
+    "build": "node scripts/build.js",
+    "test": "node --test tests/*.test.js",
+    "eval": "node tests/evaluate.js",
+    "mcp": "node mcp/server.js",
+    "demo:mcp": "node mcp/demo.js",
+    "demo:graph": "node mcp/graph.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.3",
+    "@langchain/langgraph": "^1.7.7",
+    "@libsql/client": "^0.18.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "langsmith": "^0.14.6",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.2"
+  }
+}

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#31253c" />
+    <title>Your account · LostLink</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body class="authpage">
+    <header>
+      <div class="bar"><a class="brand" href="/">LostLink</a></div>
+    </header>
+    <main class="auth-layout">
+      <div class="auth-image">
+        <img
+          src="/images/tote.webp"
+          alt="Navy canvas tote from the sample found board"
+        />
+        <div>
+          <strong>Navy canvas tote</strong
+          ><span>Library steps · Found report LL-1042</span>
+        </div>
+      </div>
+      <section class="auth-card">
+        <h1 id="authTitle">Sign in to LostLink</h1>
+        <p id="intro">Open your found board, saved searches, and inbox.</p>
+        <form class="formgrid" id="authForm">
+          <label
+            >Email address<input
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="you@gmail.com"
+              required
+              maxlength="254"
+          /></label>
+          <label id="usernameLabel" hidden
+            >Username<input
+              name="username"
+              autocomplete="username"
+              minlength="3"
+              maxlength="24"
+              pattern="[A-Za-z0-9_]{3,24}"
+              placeholder="e.g. cityfinder"
+          /></label>
+          <label id="recoveryLabel" hidden
+            >Recovery key<input
+              name="code"
+              autocomplete="off"
+              autocapitalize="none"
+              maxlength="40"
+              pattern="[a-fA-F0-9]{40}"
+              spellcheck="false"
+          /></label>
+          <label
+            ><span id="passLabel">Password</span
+            ><input
+              name="password"
+              type="password"
+              autocomplete="current-password"
+              required
+              maxlength="128"
+          /></label>
+          <div class="inlineerror" id="authError" role="alert"></div>
+          <button class="primary" id="authSubmit">Sign in</button>
+        </form>
+        <div class="auth-links">
+          <button id="switchMode" class="smallbtn">Create an account</button
+          ><button id="forgot" class="smallbtn">Forgot password?</button>
+        </div>
+        <div id="keyPanel" hidden>
+          <code id="newKey"></code
+          ><button class="primary" id="savedKey">
+            I’ve saved my key · Continue
+          </button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/signin.js"></script>
+  </body>
+</html>

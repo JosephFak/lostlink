@@ -1,0 +1,23 @@
+{
+  "description": "olive headset",
+  "result": {
+    "state": "matches",
+    "question": null,
+    "candidates": [
+      {
+        "id": "LL-1041",
+        "title": "Olive headphones",
+        "quote": "Olive over-ear headphones with a padded headband and folding ear cups.",
+        "location": "Listening room",
+        "date": "2026-12-07",
+        "terms": [
+          "green",
+          "headphones"
+        ]
+      }
+    ]
+  },
+  "sources": [
+    "LL-1041"
+  ]
+}

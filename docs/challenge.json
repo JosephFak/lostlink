@@ -1,0 +1,92 @@
+{
+  "size": 12,
+  "baselineCorrect": 5,
+  "retrievalCorrect": 12,
+  "grounded": true,
+  "rows": [
+    {
+      "query": "the thing that keeps rain off my head with a curved handle",
+      "expected": "LL-1038",
+      "baseline": "none",
+      "actual": "LL-1038",
+      "grounded": true
+    },
+    {
+      "query": "I think I dropped a pair of headphones in the area",
+      "expected": "LL-1041",
+      "baseline": "LL-1041",
+      "actual": "LL-1041",
+      "grounded": true
+    },
+    {
+      "query": "a tote, can't remember which color",
+      "expected": "clarify",
+      "baseline": "LL-1042",
+      "actual": "clarify",
+      "grounded": true
+    },
+    {
+      "query": "black bicycle print shopping bag",
+      "expected": "LL-1036",
+      "baseline": "LL-1036",
+      "actual": "LL-1036",
+      "grounded": true
+    },
+    {
+      "query": "my thermos was silver and the base was narrow",
+      "expected": "LL-1035",
+      "baseline": "LL-1035",
+      "actual": "LL-1035",
+      "grounded": true
+    },
+    {
+      "query": "a violin at the library steps",
+      "expected": "none",
+      "baseline": "none",
+      "actual": "none",
+      "grounded": true
+    },
+    {
+      "query": "navy bluetooth speaker",
+      "expected": "none",
+      "baseline": "LL-1042",
+      "actual": "none",
+      "grounded": true
+    },
+    {
+      "query": "a diary, it definitely wasn't blue; it had an elastic band",
+      "expected": "LL-1039",
+      "baseline": "LL-1034",
+      "actual": "LL-1039",
+      "grounded": true
+    },
+    {
+      "query": "cordless mouse at the north entrance",
+      "expected": "none",
+      "baseline": "none",
+      "actual": "none",
+      "grounded": true
+    },
+    {
+      "query": "little book for sketches with a spiral and grid paper",
+      "expected": "LL-1034",
+      "baseline": "none",
+      "actual": "LL-1034",
+      "grounded": true
+    },
+    {
+      "query": "a purse or bag, not sure how to describe it",
+      "expected": "clarify",
+      "baseline": "none",
+      "actual": "clarify",
+      "grounded": true
+    },
+    {
+      "query": "where is my black hard shell suitcase",
+      "expected": "none",
+      "baseline": "LL-1036",
+      "actual": "none",
+      "grounded": true
+    }
+  ]
+}

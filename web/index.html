@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#31253c" />
+    <title>LostLink · The found desk</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23483962'/%3E%3Ctext x='10' y='30' font-size='29' fill='white'%3EL%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body hidden>
+    <header>
+      <div class="bar">
+        <a class="brand" href="#board" aria-label="LostLink home"
+          ><svg viewBox="0 0 38 38" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="4.5">
+              <rect
+                x="5"
+                y="13"
+                width="21"
+                height="12"
+                rx="6"
+                transform="rotate(-45 15 19)"
+              />
+              <rect
+                x="14"
+                y="12"
+                width="21"
+                height="12"
+                rx="6"
+                transform="rotate(-45 24 18)"
+              />
+            </g></svg
+          >LostLink</a
+        >
+        <nav aria-label="Main navigation">
+          <a href="#board" id="boardlink">Found board</a
+          ><a href="#searches" id="caseslink">My searches</a>
+          <a href="#inbox" id="inboxlink">Inbox</a>
+        </nav>
+        <button id="account" class="accountbtn">My profile</button>
+        <button class="reportbtn" id="report">
+          <b aria-hidden="true">＋</b> Report a find
+        </button>
+      </div>
+    </header>
+    <main>
+      <section id="board">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="kicker"><i></i> THE LOST &amp; FOUND DESK</div>
+            <h1>Missing <em>something?</em></h1>
+            <p>
+              Tell us what you lost. We’ll look through the found reports for a
+              match.
+            </p>
+            <form id="searchform">
+              <span class="glass"></span
+              ><input
+                type="text"
+                name="query"
+                id="query"
+                required
+                minlength="2"
+                maxlength="500"
+                aria-label="Describe your lost item"
+                placeholder="A navy tote near the library…"
+              /><button>Find matches</button>
+            </form>
+            <button class="example" id="example">
+              Try a sample search <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <div class="tag-art" aria-hidden="true">
+            <svg viewBox="0 0 300 260">
+              <defs>
+                <pattern
+                  id="lines"
+                  width="6"
+                  height="6"
+                  patternUnits="userSpaceOnUse"
+                >
+                  <path d="M0 0V6" stroke="#3b3441" stroke-width="2" />
+                </pattern>
+                <filter
+                  id="shadow"
+                  x="-40%"
+                  y="-40%"
+                  width="190%"
+                  height="200%"
+                >
+                  <feDropShadow
+                    dx="2"
+                    dy="6"
+                    stdDeviation="5"
+                    flood-color="#34263e"
+                    flood-opacity=".18"
+                  />
+                </filter>
+              </defs>
+              <path
+                d="M186 -5 Q159 48 195 68 T202 107"
+                fill="none"
+                stroke="#6c597b"
+                stroke-width="2.2"
+              />
+              <g transform="rotate(15 180 134)" filter="url(#shadow)">
+                <path
+                  d="M125 41h99l13 23v151h-126V64z"
+                  fill="#a4ad84"
+                  stroke="#79815f"
+                />
+                <circle cx="175" cy="56" r="5" fill="#dcd2e7" />
+              </g>
+              <g transform="rotate(-13 148 140)" filter="url(#shadow)">
+                <path
+                  d="M75 68h126l13 21v141H62V89z"
+                  fill="#f9efd5"
+                  stroke="#9c927e"
+                />
+                <circle cx="138" cy="82" r="7" fill="#a69577" />
+                <circle cx="138" cy="82" r="3.8" fill="#dbd0df" />
+                <text
+                  x="138"
+                  y="111"
+                  text-anchor="middle"
+                  fill="#494139"
+                  font-family="monospace"
+                  font-size="10"
+                  letter-spacing="2"
+                >
+                  LOST PROPERTY
+                </text>
+                <line x1="77" x2="199" y1="121" y2="121" stroke="#b9ac93" />
+                <text
+                  x="138"
+                  y="151"
+                  text-anchor="middle"
+                  fill="#493d40"
+                  font-size="28"
+                  font-style="italic"
+                  font-family="Georgia"
+                >
+                  Found desk
+                </text>
+                <text
+                  x="138"
+                  y="172"
+                  text-anchor="middle"
+                  fill="#494139"
+                  font-size="10"
+                  font-family="monospace"
+                  letter-spacing="1.5"
+                >
+                  CLAIM TICKET
+                </text>
+                <rect
+                  x="82"
+                  y="186"
+                  width="115"
+                  height="18"
+                  fill="url(#lines)"
+                />
+                <text
+                  x="138"
+                  y="217"
+                  text-anchor="middle"
+                  fill="#494139"
+                  font-family="monospace"
+                  font-size="9"
+                >
+                  LL · 01042
+                </text>
+              </g>
+              <path
+                d="M123 81 Q103 39 131 17 T179 -12"
+                fill="none"
+                stroke="#705a4b"
+                stroke-width="2.5"
+              />
+            </svg>
+          </div>
+        </div>
+        <div class="section-head">
+          <div>
+            <div class="kicker muted">THE REGISTER</div>
+            <h2>Found items</h2>
+          </div>
+          <label class="sort"
+            >Sort
+            <select id="sort">
+              <option value="newest">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="name">Item name</option>
+            </select></label
+          >
+        </div>
+        <div id="filters" aria-label="Item categories"></div>
+        <p id="count" class="count" aria-live="polite"></p>
+        <div id="grid" class="grid"></div>
+      </section>
+      <section id="searches" hidden>
+        <div class="section-head">
+          <div>
+            <div class="kicker muted">YOUR DESK</div>
+            <h1>My searches</h1>
+            <p>
+              Reopen a search to review its evidence or add a missing detail.
+            </p>
+          </div>
+          <a class="soft" href="#board">New search</a>
+        </div>
+        <div id="history"></div>
+      </section>
+      <section id="inbox" hidden>
+        <div class="section-head">
+          <div>
+            <div class="kicker muted">YOUR DESK</div>
+            <h1>Inbox</h1>
+            <p>Arrange a pickup with the other person here.</p>
+          </div>
+          <button class="soft" id="refreshInbox">Refresh</button>
+        </div>
+        <div id="threads" aria-live="polite"></div>
+      </section>
+      <p id="error" role="alert" hidden></p>
+    </main>
+    <footer>
+      <strong>LostLink</strong
+      ><span>Member desk · Sample items are labeled</span
+      ><a class="download" href="/LostLink-source.zip" download
+        >Project source</a
+      ><button id="tour">Demo guide</button>
+    </footer>
+    <dialog id="modal" aria-label="LostLink desk details">
+      <div class="dialogtop">
+        <span class="kicker">LOSTLINK / FOUND DESK</span
+        ><button id="close" aria-label="Close dialog">×</button>
+      </div>
+      <div id="dialogbody"></div>
+    </dialog>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
